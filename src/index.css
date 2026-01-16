@@ -1,0 +1,202 @@
+@import "../styles/globals.css";
+
+:root {
+  --paper: #faf8f5;
+  --ink: #1a1a1a;
+  --ink-light: #555;
+  --ink-faded: #888;
+  --accent: #1a1a1a;
+  --rule: #ddd;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lora', Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header-rule {
+  height: 1px;
+  background: var(--ink);
+}
+
+.site-title {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  margin: 1.5rem 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.nav a {
+  color: var(--ink-light);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+/* Main */
+.main {
+  margin-top: 2rem;
+}
+
+/* Intro */
+.intro {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.lead {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.6;
+  margin: 0;
+  font-style: italic;
+}
+
+.lead a {
+  color: var(--ink);
+}
+
+/* Divider */
+.divider {
+  width: 40px;
+  height: 1px;
+  background: var(--ink);
+  margin: 2.5rem auto;
+}
+
+/* About / Columns */
+.about {
+  margin-bottom: 2.5rem;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 600px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+.column p {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--ink-light);
+}
+
+.column p:last-child {
+  margin-bottom: 0;
+}
+
+/* Links Section */
+.links-section {
+  margin-top: 2.5rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  text-align: center;
+  margin: 0 0 1.5rem;
+  color: var(--ink-faded);
+}
+
+.links-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+
+@media (max-width: 500px) {
+  .links-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.link-card {
+  display: block;
+  padding: 1.25rem;
+  background: var(--paper);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.link-card:hover {
+  background: #f5f3f0;
+}
+
+.link-label {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.link-desc {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--ink-faded);
+}
+
+/* Footer */
+.footer {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.footer-rule {
+  height: 1px;
+  background: var(--ink);
+  margin-bottom: 1.5rem;
+}
+
+.footer p {
+  font-size: 0.8rem;
+  color: var(--ink-faded);
+  margin: 0;
+}
