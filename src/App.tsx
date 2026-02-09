@@ -29,7 +29,7 @@ export function App() {
             <div className="column">
               <p>
                 I build software and spend time in the mountains. Currently
-                focused on AI-first software development at Firstloop.
+                focused on AI-native software development at Firstloop.
               </p>
               <p>
                 When I'm not writing code, I'm in the mountains hiking and skiing.
@@ -37,9 +37,9 @@ export function App() {
             </div>
             <div className="column">
               <p>
-                I believe good software, like a good trail, should lead somewhere
-                worthwhile. I care about clean code, thoughtful design, and
-                building things that matter.
+                I believe the best software, like a good trail, is the kind that
+                takes you somewhere. I ship often and (try to) publish
+                frequently.
               </p>
               <p>
                 Based in Denver, Colorado.
@@ -64,7 +64,7 @@ export function App() {
               className="link-card"
             >
               <span className="link-label">Firstloop</span>
-              <span className="link-desc">AI-first software development</span>
+              <span className="link-desc">AI-native software development</span>
             </a>
             <a
               href="https://github.com/jcollingj/"

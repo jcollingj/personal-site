@@ -263,6 +263,11 @@ const styles = `
     padding: 0;
   }
 
+  .article-content img {
+    max-width: 100%;
+    height: auto;
+  }
+
   .article-content blockquote {
     border-left: 2px solid var(--ink);
     padding-left: 1.25rem;
